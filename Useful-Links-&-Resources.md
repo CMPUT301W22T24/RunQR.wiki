@@ -1,1 +1,2 @@
 - https://stackoverflow.com/questions/22064691/how-to-add-images-to-listview-in-android
+- https://mehmandarov.com/generating-qr-codes-with-secure-hashes-using-java/
