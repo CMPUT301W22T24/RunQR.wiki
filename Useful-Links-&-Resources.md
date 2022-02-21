@@ -2,3 +2,4 @@
 - https://mehmandarov.com/generating-qr-codes-with-secure-hashes-using-java/
 - https://www.qrcodechimp.com/qr-code-generator-for-text
 - https://github.com/nambicompany/expandable-fab - Expandable Floating Button
+- https://medium.com/codex/how-to-implement-a-qr-code-scanner-in-android-studio-559a3066dd7a#:~:text=To%20test%20this%20app%2C%20run,the%20ImageButton%20to%20scan%20it.
