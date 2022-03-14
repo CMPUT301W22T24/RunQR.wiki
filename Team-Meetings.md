@@ -30,5 +30,6 @@ March 11, 2022:
 
 March 16, 2022:
 
-* Decided to propose a new scoring algorithm for now: like proposed algorithm except we do digit ^ n where n is total occurrence and the score for each digit and its occurrence and then the final score is floor(log(incremented_score)) [kind of confusing right now, will clarify for part 4]
-* Due to issues with photo and location saving for QRCodes, the ability to browse QRCodes is
+* Decided to propose a new scoring algorithm for now: like proposed algorithm except we do: incremented_score += digit ^ n where n is total occurrence and the score for each digit and its occurrence and then the final score is floor(log(incremented_score)) [kind of confusing right now, will clarify for part 4]
+* Due to issues with photo and location saving for QRCodes, the ability to browse QRCodes is not fully implemented: a new activity is made (DisplayQRCode activity) which opens once QRCode in list of QRLibrary activity listview is clicked on, location and image is not shown but score is
+* Will add photo + location details for part 4 
