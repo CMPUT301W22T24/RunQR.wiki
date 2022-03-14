@@ -1,1 +1,0 @@
-https://stackoverflow.com/questions/43043936/close-a-fragment-on-button-click-which-is-inside-that-fragment Author:DrGregoryHouse Date:22/2/6 License:Creative Commons Attribution-ShareAlike 3.0 license
