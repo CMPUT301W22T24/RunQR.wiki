@@ -1,0 +1,34 @@
+March 2, 2022:
+
+* Worked on implementing AddQRFragment which uses CodeScanner code (borrowed from online github: https://github.com/yuriy-budiyev/code-scanner)
+* AddQRFragment opens a scanner which allows user to scan a QRCode
+* Implemented a hashing algorithm to hash the string contents
+* Began implementing the proposed scoring algorithm, still need to test it
+
+
+
+***
+
+March 9, 2022:
+
+* Implemented proposed scoring algorithm 
+* Reworked Player class to include an instance of a newly added QRLibrary class which tracks which QRCodes have been added by the Player
+* Worked on showing a listview of QRCode items in a QRLibrary activity 
+* Started working on firebase connection and integrating database functionality for storing QRCodes and Player objects, still having issues with it
+
+
+
+***
+
+March 11, 2022:
+
+* Implemented deletion of QRCodes in QRLibrary activity which is opened when QRLibrary option is clicked from dropdown in appbar
+* Scoring algorithm is wrong, think it's easier to just implement our own scoring algorithm which counts total occurrences of digits in the hash and does something with it (need to look into this more)
+
+
+***
+
+March 16, 2022:
+
+* Decided to propose a new scoring algorithm for now: like proposed algorithm except we do digit ^ n where n is total occurrence and the score for each digit and its occurrence and then the final score is floor(log(incremented_score)) [kind of confusing right now, will clarify for part 4]
+* Due to issues with photo and location saving for QRCodes, the ability to browse QRCodes is
